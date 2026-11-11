@@ -30,7 +30,7 @@ Every Ifiok user is a **student**. Learning, sharing, explaining and tutoring ar
 
 | PayPal sandbox account | Email | Password | Used for |
 |---|---|---|---|
-| Student 1's PayPal | `sb-estth53638508-1@personal.example.com` | `Ifiok-xedcNmFJ5bwTVCQ9` | Approving a tutoring payment |
+| Student 1's PayPal | `sb-estth53638508-1@personal.example.com` | `knkjqCmV4_3D*Dz` | Approving a tutoring payment |
 | Student 2's PayPal | `sb-estth53638508@personal.example.com` | `Cw7x/x><` | Receiving tutoring and contribution payouts |
 
 Both students take the same course, **IFK 102 · Electricity and Magnetism (Ifiok demo)**: Ohm's law, Kirchhoff's laws, Thevenin's theorem and Capacitors. Its lessons are already built.
